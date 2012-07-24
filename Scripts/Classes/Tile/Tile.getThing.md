@@ -1,6 +1,6 @@
 Returns the item at the index specified by the parameter.
 
-    [[Thing]] [[Tile]].*getThing*([[Integer]] index)
+    [[Thing]] [[Tile]].getThing([[Integer]] index)
 
 
 Return Value
