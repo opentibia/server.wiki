@@ -12,12 +12,13 @@ Returns the item at the specified stackpos, or nil if there is no such item.
 Parameters
 ==========
 
-- Integer index - The index of the thing to retrieve, index is counted as follows, from the bottom of the tile.
--- Ground, if there is no ground, the next thing has index 0.
--- topItems, topItems are items with the ALWAYS_ON_TOP flag these include, but are not limited to walls, borders, rocks etc.
--- Creatures
+* Integer index - The index of the thing to retrieve, index is counted as follows, from the bottom of the tile.
+    * Ground, if there is no ground, the next thing has index 0.
+
+    * topItems, topItems are items with the ALWAYS_ON_TOP flag these include, but are not limited to walls, borders, rocks etc.
+    * Creatures
 downItems, downItems are most moveable items, like weapons, books, torches etc.
--- A negative index means that the items are counted from the top of the tile instead. So -1 means the item ontop of the tile.
+    * A negative index means that the items are counted from the top of the tile instead. So -1 means the item ontop of the tile.
 
 
 Examples
