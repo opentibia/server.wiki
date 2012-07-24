@@ -26,13 +26,14 @@ Examples
 
 If the tile contains:
 
-Index   Item
- 0  dirt ground (id 103)
- 1  grass border (id 4550)
- 2  swamp plant (id 2776)
- 3  a rat
- 4  a fire sword (id 2393)
-
+<table>
+<tr><th>Index</th><th>Item</th></tr>
+<tr>  <td>0</td>  <td>dirt ground (id 103)</td></tr>
+<tr>  <td>1</td>  <td>grass border (id 4550)</td></tr>
+<tr>  <td>2</td>  <td>swamp plant (id 2776)</td></tr>
+<tr>  <td>3</td>  <td>a rat</td></tr>
+<tr>  <td>4</td>  <td>a fire sword (id 2393)</td></tr>
+</table>
     -- 'tile' is the tile above
  
     --The following returns the ground item
