@@ -34,6 +34,7 @@ If the tile contains:
 <tr>  <td>3</td>  <td>a rat</td></tr>
 <tr>  <td>4</td>  <td>a fire sword (id 2393)</td></tr>
 </table>
+```lua
     -- 'tile' is the tile above
  
     --The following returns the ground item
@@ -47,3 +48,4 @@ If the tile contains:
     --The following returns the fire sword
     fire_sword = tile:getThing(-1) -- -1 is the top item
     fire_sword:getName() -- returns "fire sword"
+```
