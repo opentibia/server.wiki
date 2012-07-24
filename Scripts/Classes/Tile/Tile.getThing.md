@@ -17,8 +17,9 @@ Parameters
 
     * topItems, topItems are items with the ALWAYS_ON_TOP flag these include, but are not limited to walls, borders, rocks etc.
     * Creatures
-downItems, downItems are most moveable items, like weapons, books, torches etc.
-    * A negative index means that the items are counted from the top of the tile instead. So -1 means the item ontop of the tile.
+    * downItems, downItems are most moveable items, like weapons, books, torches etc.
+
+    A negative index means that the items are counted from the top of the tile instead. So -1 means the item ontop of the tile.
 
 
 Examples
