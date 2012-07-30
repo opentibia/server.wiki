@@ -9,13 +9,13 @@
     - Move items from legacy to trunk.
 
 - Add OnTimerEvent
-    Would allow to schedule actions in the future without keeping the current event thread alive (as `wait`) does.
+    - Would allow to schedule actions in the future without keeping the current event thread alive (as `wait`) does.
     
-    Proposed solution: Add a new queue to ScriptManager with <microtime, Listener_ptr>, check this at the same time as timer event and dispatch any that have run out. Register function should be `registerTimerEvent(1000, handler [, repeating])`.
+    - Proposed solution: Add a new queue to ScriptManager with <microtime, Listener_ptr>, check this at the same time as timer event and dispatch any that have run out. Register function should be `registerTimerEvent(1000, handler [, repeating])`.
 
 - Update IO code to match new database schema.
 
-    Currently, the server is not up-to-date with the new database structure.
+    - Currently, the server is not up-to-date with the new database structure.
 
 - Improve NPC system so order of conversations is intuitive (right now, since it uses table keys, the priority of phrases  essentially random).
 
