@@ -28,3 +28,5 @@
     When players log out, keep them in memory, save everything at the same time (every 30s?) and the flush out players etc.
 
     Flag tiles / containers / items / players as dirty when they are changed, so we don't have to save EVERYTHING every single save.
+
+- Client Version selection server side (support everything 7.4..9.6+).
