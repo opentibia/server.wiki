@@ -1,3 +1,5 @@
+# Getting master useable
+
 - 9.60 support
     - Update ProtocolGame / protocolLogin so connecting using that client and moving around does not give any errors.
     - Add Market.
@@ -13,4 +15,16 @@
 
     Currently, the server is not up-to-date with the new database structure.
 
-- Add simple HTTP server to serve JSON request.
+# Future goals
+
+- Add simple HTTP server to serve JSON request for server status.
+
+- Improve the admin interface.
+
+- Better logging support using boost::logging rather than std::cout. Allow redirection to an output file, color for different log levels.
+
+- Incremental saving.
+
+    When players log out, keep them in memory, save everything at the same time (every 30s?) and the flush out players etc.
+
+    Flag tiles / containers / items / players as dirty when they are changed, so we don't have to save EVERYTHING every single save.
