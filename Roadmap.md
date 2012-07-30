@@ -1,5 +1,7 @@
 # Getting master useable
 
+# Version 0.7.0
+
 - 9.60 support
     - Update ProtocolGame / protocolLogin so connecting using that client and moving around does not give any errors.
     - Add Market.
@@ -23,14 +25,14 @@
 
 - Add simple HTTP server to serve JSON request for server status.
 
-- Improve the admin interface.
+- Improve the administration interface.
 
-- Better logging support using boost::logging rather than std::cout. Allow redirection to an output file, color for different log levels.
+- Better logging support using [boost::log](http://boost-log.sourceforge.net/) rather than std::cout. Allow redirection to an output file, color for different log levels. Implement native logging like Windows Events and Syslog.
 
 - Incremental saving.
 
-    When players log out, keep them in memory, save everything at the same time (every 30s?) and the flush out players etc.
+    - When players log out, keep them in memory, save everything at the same time (every 30s?) and the flush out players etc.
 
-    Flag tiles / containers / items / players as dirty when they are changed, so we don't have to save EVERYTHING every single save.
+    - Flag tiles / containers / items / players as dirty when they are changed, so we don't have to save EVERYTHING every single save.
 
 - Client Version selection server side (support everything 7.4..9.6+).
