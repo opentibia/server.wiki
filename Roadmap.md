@@ -15,6 +15,10 @@
 
     Currently, the server is not up-to-date with the new database structure.
 
+- Improve NPC system so order of conversations is intuitive (right now, since it uses table keys, the priority of phrases  essentially random).
+
+- Add a simple quest system module that allows levers, switches etc. to be configured easily.
+
 # Future goals
 
 - Add simple HTTP server to serve JSON request for server status.
