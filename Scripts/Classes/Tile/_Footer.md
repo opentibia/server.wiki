@@ -3,18 +3,18 @@
 [[Tile]] Reference
 </th></tr>
 <tr><td><center>
-[[getThing|Tile.getThing]] |
-[[getCreatures|Tile.getCreatures]] |
 [[addItem|Tile.addItem]] |
-[[getItemCount|Tile.getItemCount]] |
-[[getItem|Tile.getItem]] |
+[[getCreatures|Tile.getCreatures]] |
 [[getDownItem|Tile.getDownItem]] |
-[[getItems|Tile.getItems]] |
-[[getMoveableItems|Tile.getMoveableItems]] |
-[[getItemsWithItemID|Tile.getItemsWithItemID]] |
+[[getItemCount|Tile.getItemCount]] |
 [[getItemsWithActionID|Tile.getItemsWithActionID]] |
-[[getItemWithItemID|Tile.getItemWithItemID]] |
+[[getItemsWithItemID|Tile.getItemsWithItemID]] |
+[[getItems|Tile.getItems]] |
 [[getItemWithActionID|Tile.getItemWithActionID]] |
-[[queryAdd|Tile.queryAdd]] |
-[[hasProperty|Tile.hasProperty]]
+[[getItemWithItemID|Tile.getItemWithItemID]] |
+[[getItem|Tile.getItem]] |
+[[getMoveableItems|Tile.getMoveableItems]] |
+[[getThing|Tile.getThing]] |
+[[hasProperty|Tile.hasProperty]] |
+[[queryAdd|Tile.queryAdd]]
 </center></td></tr>

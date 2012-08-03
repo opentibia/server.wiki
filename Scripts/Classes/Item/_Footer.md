@@ -1,0 +1,23 @@
+<table width="100%">
+<tr><th>
+[[Item]] Reference
+</th></tr>
+<tr><td><center>
+[[createItem]]
+</center></td></tr>
+<tr><td><center>
+[[eraseAttribute|Item.eraseAttribute]] |
+[[getAttribute|Item.getAttribute]] |
+[[getCount|Item.getCount]] |
+[[getItemID|Item.getItemID]] |
+[[getLongName|Item.getLongName]] |
+[[getRawAttribute|Item.getRawAttribute]] |
+[[getSubtype|Item.getSubtype]] |
+[[getWeight|Item.getWeight]] |
+[[isPickupable|Item.isPickupable]] |
+[[setAttribute|Item.setAttribute]] |
+[[setCount|Item.setCount]] |
+[[setItemID|Item.setItemID]] |
+[[setSubtype|Item.setSubtype]] |
+[[startDecaying|Item.startDecaying]]
+</center></td></tr>

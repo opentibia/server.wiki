@@ -1,0 +1,1 @@
+A *Condition* is something that affects a creature, it can have lots of effects.

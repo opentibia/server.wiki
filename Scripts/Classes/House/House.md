@@ -1,0 +1,1 @@
+A *House* is a house on the map.

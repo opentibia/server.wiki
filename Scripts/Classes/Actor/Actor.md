@@ -1,0 +1,1 @@
+An *Actor* is either a monster or an NPC. Essentially a [[creature]] with AI.
