@@ -29,6 +29,8 @@ If you want to work on the legacy branch of OT (ie. 0.6.3~), check out the legac
 
     git checkout legacy
 
-Will switch you over to the legacy branch, you can now make changes etc.
+Will switch you over to the legacy branch, you can now make changes etc. The workflow is the same as working on master, use `git add` and `git commit` to create your commits, when you are ready to publish the commits use git pull / git push.
 
-The workflow is the same as working on master, use `git add` and `git commit` to create your commits, when you are ready to publish the commits use git pull / git push.
+If you want to move back to the master branch, just do:
+
+    git checkout master
