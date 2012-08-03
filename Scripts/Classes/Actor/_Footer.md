@@ -54,6 +54,11 @@
 [[openShop|Actor.openShop]] |
 [[closeShop|Actor.closeShop]]
 </center></td></tr>
+</table>
+<table width="100%">
+<tr><th>
+[[Creature]] Reference
+</th></tr>
 <tr><td><center>
 [[addSummon|Creature.addSummon]] |
 [[getArmor|Creature.getArmor]] |
@@ -83,6 +88,11 @@
 [[setRawCustomValue|Creature.setRawCustomValue]] |
 [[walk|Creature.walk]]
 </center></td></tr>
+</table>
+<table width="100%">
+<tr><th>
+[[Thing]] Reference
+</th></tr>
 <tr><td><center>
 [[destroy|Thing.destroy]] |
 [[getName|Thing.getName]] |

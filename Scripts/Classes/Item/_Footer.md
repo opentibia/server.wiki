@@ -24,7 +24,7 @@
 </table>
 <table width="100%">
 <tr><th>
-[[Item]] Reference
+[[Thing]] Reference
 </th></tr>
 <tr><td><center>
 [[destroy|Thing.destroy]] |
