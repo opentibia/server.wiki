@@ -1,3 +1,22 @@
 Welcome to the OpenTibia wiki!
 ***
-There is a lot of work to be done, first off, importing of the documentation from the old OTFans wiki!
+# Tutorials
+
+* [[How to compile OTServ|Compiling]]
+* [[How to use git]]
+
+# Script Documentation
+- [[Thing]]
+    - [[Creature]]
+    - [[Player]]
+    - [[Actor]]
+- [[Item]]
+    - [[Container]]
+    - [[Depot]]
+
+- [[Map]]
+- [[House]]
+- [[Town]]
+- [[Vocation]]
+- [[Waypoint]]
+- [[Channel]]
