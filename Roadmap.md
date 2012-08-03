@@ -21,6 +21,23 @@
 
 - Add a simple quest system module that allows levers, switches etc. to be configured easily.
 
+- Update to Lua 5.2
+
+- Rewrite event scheduler so new coroutines are only spawned if necessary.
+
+    This would allow using LuaJIT (which is now impossible since spawning 1000s of hardware thread per second is not viable).
+
+    This would be implemented by keeping a pool of coroutines available for event handling. Each coroutine would have a root function akin to:
+    
+        function thread_root()
+            while true
+                handler, event = coroutine.yield('READY')
+                handler(event)
+            end
+        end
+
+    Then check for the `READY` (or `WAIT`) code in source and adding the coroutine to the appropriate pool.
+
 # Future goals
 
 - Add simple HTTP server to serve JSON request for server status.
