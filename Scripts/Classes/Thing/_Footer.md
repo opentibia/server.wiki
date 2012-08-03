@@ -1,4 +1,4 @@
-<table>
+<table width="100%">
 <tr><th>
 [[Thing]] Reference
 </th></tr>
