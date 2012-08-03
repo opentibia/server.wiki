@@ -25,6 +25,13 @@ cd server
 
 ## Configuring
 
+First create a build directory
+
+```sh
+mkdir build
+cd build
+```
+
 ### Via CMake command line
 
 If don't want to supply any option, just run:
@@ -32,7 +39,7 @@ If don't want to supply any option, just run:
 cmake ..
 ```
 
-Otherwise you can supply some available options like USE_LUAJIT, USE_MYSQL, USE_SQLITE, USE_CPP1.
+Otherwise you can supply some available options like USE_LUAJIT, USE_MYSQL, USE_SQLITE, USE_CPP11, USE_PCH.
 Example:
 ```sh
 cmake .. -DUSE_LUAJIT=ON -DUSE_MYSQL=ON
@@ -50,14 +57,13 @@ cmake-gui ..
 ## Compiling
 
 ```sh
-mkdir build
-cd build
-cmake ..
 make
 ```
+
+**TIP**: If you have multiple cores, use -j4 option to build using 4 cores.
 
 ## Running
 ```sh
 cd ..
-./otserv
+./build/otserv
 ```
