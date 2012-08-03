@@ -6,3 +6,4 @@
 [[getDepotID|Depot.getDepotID]] |
 [[setDepotID|Depot.setDepotID]]
 </center></td></tr>
+</table>

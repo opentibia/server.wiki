@@ -9,3 +9,4 @@
 [[getWaypoints|Map.getWaypoints]] |
 [[rayCast|Map.rayCast]]
 </center></td></tr>
+</table>

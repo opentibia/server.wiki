@@ -10,3 +10,4 @@
 [[removeUser|Channel.removeUser]] |
 [[talk|Channel.talk]]
 </center></td></tr>
+</table>

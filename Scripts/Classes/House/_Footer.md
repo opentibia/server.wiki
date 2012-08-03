@@ -21,3 +21,4 @@
 [[setPaidUntil|House.setPaidUntil]] |
 [[setSubownerList|House.setSubownerList]]
 </center></td></tr>
+</table>

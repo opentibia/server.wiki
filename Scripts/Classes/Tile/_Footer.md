@@ -18,3 +18,4 @@
 [[hasProperty|Tile.hasProperty]] |
 [[queryAdd|Tile.queryAdd]]
 </center></td></tr>
+</table>

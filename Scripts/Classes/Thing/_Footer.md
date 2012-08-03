@@ -12,3 +12,4 @@
 [[isMoveable|Thing.isMoveable]] |
 [[moveTo|Thing.moveTo]]
 </center></td></tr>
+</table>
