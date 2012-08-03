@@ -21,6 +21,11 @@
 [[setSubtype|Item.setSubtype]] |
 [[startDecaying|Item.startDecaying]]
 </center></td></tr>
+</table>
+<table width="100%">
+<tr><th>
+[[Item]] Reference
+</th></tr>
 <tr><td><center>
 [[destroy|Thing.destroy]] |
 [[getName|Thing.getName]] |
