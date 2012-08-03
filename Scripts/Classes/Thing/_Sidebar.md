@@ -1,1 +1,0 @@
-[[destroy|Thing.destroy]]() |  [[getName|Thing.getName]]() |  [[getParent|Thing.getParent]]() |  [[getPosition|Thing.getPosition]]() |  [[getDescription|Thing.getDescription]]([int lookdistance]) |  [[getParentTile|Thing.getParentTile]]() |  [[isMoveable|Thing.isMoveable]]() | [[moveTo|Thing.moveTo]](Position pos)
