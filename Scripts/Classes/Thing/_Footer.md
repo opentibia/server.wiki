@@ -2,7 +2,7 @@
 <tr><th>
 [[Thing]] Reference
 </th></tr>
-<tr><td>
+<tr><td><center>
 [[destroy|Thing.destroy]] |
 [[getName|Thing.getName]] |
 [[getParent|Thing.getParent]] |
@@ -11,4 +11,4 @@
 [[getParentTile|Thing.getParentTile]] |
 [[isMoveable|Thing.isMoveable]] |
 [[moveTo|Thing.moveTo]]
-</td></tr>
+</center></td></tr>
