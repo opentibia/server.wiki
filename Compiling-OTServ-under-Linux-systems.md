@@ -38,6 +38,8 @@ Example:
 cmake .. -DUSE_LUAJIT=ON -DUSE_MYSQL=ON
 ```
 
+If you do not have the libraries installed in the default locations, use `-DCMAKE_INCLUDE_PATH=` and `-DCMAKE_LIBRARY_PATH` to specify the search paths.
+
 ### Via CMake graphical interface
 You can use cmake-gui to configure before bulding, you will be able to change and check build options in the interface.
 
