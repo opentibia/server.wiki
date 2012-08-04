@@ -20,3 +20,4 @@ Welcome to the OpenTibia wiki!
 - [[Vocation]]
 - [[Waypoint]]
 - [[Channel]]
+- [[Command]]
