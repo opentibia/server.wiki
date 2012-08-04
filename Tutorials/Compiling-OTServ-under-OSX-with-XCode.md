@@ -20,6 +20,8 @@ Once the download is complete, extract it in your `opentibia/server/deps` direct
 
 # Compiling
 
-In your `opentibia/server` folder. Go to `projects/xcode` and open Open Tibia Server.xcodeproj. This should open XCode.
+In your `opentibia/server` folder. Go to `projects/xcode` and open `Open Tibia Server.xcodeproj`. This should open XCode.
+
+[[Images/ots-in-xcode.png|frame|width=600px|alt=The Open Tibia Server project open in XCode.]]
 
 Once done, just hit the Run button to compile and run OpenTibia.
