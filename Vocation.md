@@ -8,6 +8,6 @@ A vocation tells which role a player has in-game. The default vocations are:
 
 Vocations are highly modify able. You can enter /data/XML/vocations.xml and adjust their special attributes, as well as create new vocations and remove existing vocations. 
 
-In /data/spells/spells.xml you can decide which spells a vocation can use and learn. 
-In /data/movements/movements.xml you can decide which equipments a vocation can equip. 
-In /data/weapons/weapons.xml you can decide which weapons a vocation can use. 
+* In /data/spells/spells.xml you can decide which spells a vocation can use and learn. 
+* In /data/movements/movements.xml you can decide which equipments a vocation can equip. 
+* In /data/weapons/weapons.xml you can decide which weapons a vocation can use. 
