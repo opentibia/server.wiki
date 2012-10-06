@@ -12,7 +12,7 @@ This should finish without error, now we can move on to actually getting OTServ 
 
 Now we need to install the packages required to configure and run OTServ, run:
 
-    homebrew install autoconf automake gmp boost lua libxml2 sqlite3
+    brew install autoconf automake gmp boost lua libxml2 sqlite3
 
 This will install all tools required to compile the server.
 
