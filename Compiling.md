@@ -1,14 +1,14 @@
 Tutorials on how to compile OTServ using a number of different platforms.
 
 # Windows
-legacy:
+legacy:<br>
 http://otland.net/threads/compiling-simple-otserv-msvc-2010-linux-compiling-the-source.218342/
 
 # Linux
-master:
-[[Compiling OTServ under Linux systems]]
-legacy branch:
-http://otland.net/threads/compiling-simple-otserv-msvc-2010-linux-compiling-the-source.218342/
+master:<br>
+[[Compiling OTServ under Linux systems]]<br>
+legacy branch:<br>
+http://otland.net/threads/compiling-simple-otserv-msvc-2010-linux-compiling-the-source.218342/<br>
 
 
 # OSX
