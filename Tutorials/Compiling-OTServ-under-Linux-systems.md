@@ -9,6 +9,8 @@ Needed packages:
 * gmp library
 * libxml2 library
 * luajit library (optional)
+* mysql library (optional)
+* sqlite library (optional)
 
 For instance, if you have Ubuntu or a Debian based distribution you can install all the required packages with these commands using apt-get:
 
@@ -16,6 +18,13 @@ For instance, if you have Ubuntu or a Debian based distribution you can install 
 sudo apt-get install build-essential cmake git-core
 sudo apt-get install libboost-all-dev libgmp3-dev liblua5.1-dev libxml2-dev
 ```
+
+If you are going to use the default cmake options (it requires mysql, and sqlite), you'll also need the following:
+
+```sh
+sudo apt-get install libmysqlclient-dev mysql-server libsqlite3-dev
+```
+
 
 ## Downloading the sources
 ```sh
@@ -34,7 +43,7 @@ cd build
 
 ### Via CMake command line
 
-If don't want to supply any option, just run:
+To use the default cmake options, just run:
 ```sh
 cmake ..
 ```
@@ -55,14 +64,16 @@ cmake-gui ..
 ```
 
 ## Compiling
-
+Get out of the build folder, which should put you in the server folder and begin the compilation with make.
 ```sh
+cd ..
 make
 ```
 
 **TIP**: If you have multiple cores, use -j4 option to build using 4 cores.
 
 ## Running
+To run the server, just execute the otserv file.
 ```sh
 cd ..
 ./build/otserv
