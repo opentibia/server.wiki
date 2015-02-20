@@ -1,4 +1,4 @@
-This guide describes how to install OTServ using the terminal on mac OSX. Begin by opening up the terminal prompt.
+This guide describes how to install OTServ using MinGW on Windows. Begin by opening up the command tool.
 
 # Step 1: Install MinGW or Dev-C++
 
