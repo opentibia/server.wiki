@@ -5,7 +5,7 @@ Needed packages:
 * cmake
 * gcc
 * boost library
-* lua library
+* lua 5.1 library
 * gmp library
 * libxml2 library
 * luajit library (optional)
