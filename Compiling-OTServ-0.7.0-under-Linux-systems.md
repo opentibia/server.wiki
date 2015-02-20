@@ -51,7 +51,7 @@ cmake ..
 Otherwise you can supply some available options like USE_LUAJIT, USE_MYSQL, USE_SQLITE, USE_CPP11, USE_PCH.
 Example:
 ```sh
-cmake .. -DUSE_LUAJIT=ON -DUSE_MYSQL=ON
+cmake -DUSE_LUAJIT=On -DUSE_MYSQL=On -DCMAKE_BUILD_TYPE=Performance ..
 ```
 
 If you do not have the libraries installed in the default locations, use `-DCMAKE_INCLUDE_PATH=` and `-DCMAKE_LIBRARY_PATH` to specify the search paths.
@@ -67,7 +67,7 @@ cmake-gui ..
 Get out of the build folder, which should put you in the server folder and begin the compilation with make.
 ```sh
 cd ..
-make
+make -j2
 ```
 
 **TIP**: If you have multiple cores, use -j4 option to build using 4 cores.
