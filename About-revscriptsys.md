@@ -1,7 +1,7 @@
 # revscriptsys
 revscriptsys is a branch of OTServ that aims to improve the scripting capabilities. Once released, it will be version 0.7.0 of OTServ. One of the more important changes is that all lua functions and objects are exposed as classes instead of free functions. This allows for neater scripts and a more logical structure.
 
-For examples on how to use it, see the examples page.
+For examples on how to use it, see the [[List of Script Examples|examples]] page.
 
 ## Objects
 In revscriptsys, Items, Players, Tiles etc. are represented as **objects**. An object can be manipulated through it's member function, for example:
