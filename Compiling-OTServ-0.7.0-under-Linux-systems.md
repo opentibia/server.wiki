@@ -25,6 +25,12 @@ If you are going to use the default cmake options (it requires mysql, and sqlite
 sudo apt-get install libmysqlclient-dev mysql-server libsqlite3-dev
 ```
 
+If you are using PostgreSQL, then you need:
+
+```sh
+sudo apt-get install libpq-dev libsqlite3-dev
+```
+
 
 ## Downloading the sources
 ```sh
